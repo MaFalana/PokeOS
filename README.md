@@ -1,2 +1,2 @@
-# Pok-OS
+# PokéOS
 PokéOS Monorepo
